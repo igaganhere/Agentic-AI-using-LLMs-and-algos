@@ -185,7 +185,7 @@ agent.run(prompt)
 import requests
 import json
 
-API_KEY = 'e1528ba522ce1027a40e952b8d5d189b'
+API_KEY = 'Enter your API key' #from OpenWearther website
 def fetch_weather(city):
   url = f'https://api.openweathermap.org/data/2.5/weather?q={city}&appid={API_KEY}'
   response = requests.get(url)
